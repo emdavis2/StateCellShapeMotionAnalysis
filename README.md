@@ -1,5 +1,6 @@
 # StateCellShapeMotionAnalysis
-Code for generating figures and data in "Quantitative analysis of fibroblast migration reveals migratory states characterized by force generation, cell shape and motion" <https://doi.org/10.64898/2026.05.06.723282>
+Code for generating figures and data in "Quantitative analysis of fibroblast migration reveals migratory
+states defined by force generation, shape and motion" < https://doi.org/10.1242/jcs.265035>
 
 ## Set up
 First, to recreate the figures in the paper, the data must be downloaded from the following location: <https://drive.google.com/file/d/1ySPlUcc_0dpDjdpjCfy1bH3l7EOZfii3/view?usp=sharing>
